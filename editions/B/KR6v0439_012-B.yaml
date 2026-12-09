@@ -8,12 +8,12 @@ body:
   hash: sha256:c50224a989f1f16b1fbe42a2c6c323b905d9c829472d2a70bb1dae17076a6c33
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 本朝諸宗要集卷五, id: KR6v0439_B_5b-juan-start, juan_n: 5b, jhead: 本朝諸宗要集卷五}
-  - {type: 其他, offset: 0, content: 法華部, id: KR6v0439_B_5b-mulu-1, level: '1'}
-  - {type: 其他, offset: 0, content: 三論宗, id: KR6v0439_B_5b-mulu-2, level: '2'}
-  - {type: 其他, offset: 1934, content: 日蓮宗, id: KR6v0439_B_5b-mulu-3, level: '2'}
-  - {type: 其他, offset: 3769, content: 大念佛宗, id: KR6v0439_B_5b-mulu-4, level: '2'}
-  - {type: 其他, offset: 4978, content: 天台宗, id: KR6v0439_B_5b-mulu-5, level: '2'}
-  - {type: 其他, offset: 9605, content: 涅槃宗, id: KR6v0439_B_5b-mulu-6, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 法華部, id: KR6v0439_B_5b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 0, content: 三論宗, id: KR6v0439_B_5b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1934, content: 日蓮宗, id: KR6v0439_B_5b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3769, content: 大念佛宗, id: KR6v0439_B_5b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4978, content: 天台宗, id: KR6v0439_B_5b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9605, content: 涅槃宗, id: KR6v0439_B_5b-mulu-6, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 12418, content: 本朝諸宗要集卷五終, id: KR6v0439_B_5b-juan-end, juan_n: 5b, jhead: 本朝諸宗要集卷五終}
 metadata:
   title: 本朝諸宗要集
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B32/B32n0177.xml
     old_id: B32n0177
-hash: sha256:39bdd8b30b6c550b1330509db94f2bfc6b05284a339695df4ee819d0adb1b8f8
+hash: sha256:408c796d7e0e8f39cd3adaed1d6f695e1d1aafe8147e65cb953d809ed5a73009

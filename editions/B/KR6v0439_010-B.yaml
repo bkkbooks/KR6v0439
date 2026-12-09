@@ -8,10 +8,10 @@ body:
   hash: sha256:6e772012d3b85719a7f4448e0fa8d5cfe961fb8edd2eee6481b75e1f4cf24d30
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 本朝諸宗要集卷四, id: KR6v0439_B_4b-juan-start, juan_n: 4b, jhead: 本朝諸宗要集卷四}
-  - {type: 其他, offset: 0, content: 般若部, id: KR6v0439_B_4b-mulu-1, level: '1'}
-  - {type: 其他, offset: 0, content: 淨土宗, id: KR6v0439_B_4b-mulu-2, level: '2'}
-  - {type: 其他, offset: 4187, content: 遊行宗, id: KR6v0439_B_4b-mulu-3, level: '2'}
-  - {type: 其他, offset: 7602, content: 一向宗, id: KR6v0439_B_4b-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 般若部, id: KR6v0439_B_4b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 0, content: 淨土宗, id: KR6v0439_B_4b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4187, content: 遊行宗, id: KR6v0439_B_4b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7602, content: 一向宗, id: KR6v0439_B_4b-mulu-4, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10819, content: 本朝諸宗要集卷四終, id: KR6v0439_B_4b-juan-end, juan_n: 4b, jhead: 本朝諸宗要集卷四終}
 metadata:
   title: 本朝諸宗要集
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B32/B32n0177.xml
     old_id: B32n0177
-hash: sha256:1e0e003568f8019f660ea567c5b676f8a7ae011e1027ba9e60dcdd4e5e930086
+hash: sha256:17634d0e61b97e7695499ba9f1b561e9a38a9f8bea1f6e557bbcb8c84c66f106

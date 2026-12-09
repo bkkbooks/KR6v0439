@@ -8,10 +8,10 @@ body:
   hash: sha256:3ef9eda9766655cef4ee1eb9afcabc8104af7eea87d113bc7d21e6c8bd9a32a0
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 本朝諸宗要集卷三, id: KR6v0439_B_3b-juan-start, juan_n: 3b, jhead: 本朝諸宗要集卷三}
-  - {type: 其他, offset: 0, content: 方等部, id: KR6v0439_B_3b-mulu-1, level: '1'}
-  - {type: 其他, offset: 0, content: 真言宗, id: KR6v0439_B_3b-mulu-2, level: '2'}
-  - {type: 其他, offset: 3319, content: 行者宗, id: KR6v0439_B_3b-mulu-3, level: '2'}
-  - {type: 其他, offset: 5438, content: 法相宗, id: KR6v0439_B_3b-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 方等部, id: KR6v0439_B_3b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 0, content: 真言宗, id: KR6v0439_B_3b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3319, content: 行者宗, id: KR6v0439_B_3b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5438, content: 法相宗, id: KR6v0439_B_3b-mulu-4, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 12718, content: 本朝諸宗要集卷三終, id: KR6v0439_B_3b-juan-end, juan_n: 3b, jhead: 本朝諸宗要集卷三終}
 metadata:
   title: 本朝諸宗要集
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B32/B32n0177.xml
     old_id: B32n0177
-hash: sha256:936fae0207857f3fb6f5c56530cb34ccf7da30e73454af1c2b326e05dca29044
+hash: sha256:2631818fa46453264e0592c1eb02afbe7219f99c4f870bbce0f0d1606d90e7a4

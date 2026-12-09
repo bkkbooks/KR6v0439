@@ -8,15 +8,15 @@ body:
   hash: sha256:53af8e3b591ecf366d856ce0b8076ef8edde17b5545af2f0876ddd757423200a
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 本朝諸宗要集卷一, id: KR6v0439_B_1c-juan-start, juan_n: 1c, jhead: 本朝諸宗要集卷一}
-  - {type: 其他, offset: 0, content: 前文, id: KR6v0439_B_1c-mulu-1, level: '1'}
-  - {type: 其他, offset: 974, content: 四事, id: KR6v0439_B_1c-mulu-2, level: '1'}
-  - {type: 其他, offset: 974, content: 天竺論師興起事, id: KR6v0439_B_1c-mulu-3, level: '2'}
-  - {type: 其他, offset: 1248, content: 天竺佛法漢土來事, id: KR6v0439_B_1c-mulu-4, level: '2'}
-  - {type: 其他, offset: 1488, content: 佛法來日本事, id: KR6v0439_B_1c-mulu-5, level: '2'}
-  - {type: 其他, offset: 1601, content: 諸宗不同事, id: KR6v0439_B_1c-mulu-6, level: '2'}
-  - {type: 其他, offset: 1922, content: 華嚴部, id: KR6v0439_B_1c-mulu-7, level: '1'}
-  - {type: 其他, offset: 1922, content: 華嚴宗, id: KR6v0439_B_1c-mulu-8, level: '2'}
-  - {type: 其他, offset: 5681, content: 禪宗, id: KR6v0439_B_1c-mulu-9, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 前文, id: KR6v0439_B_1c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 974, content: 四事, id: KR6v0439_B_1c-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 974, content: 天竺論師興起事, id: KR6v0439_B_1c-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1248, content: 天竺佛法漢土來事, id: KR6v0439_B_1c-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1488, content: 佛法來日本事, id: KR6v0439_B_1c-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1601, content: 諸宗不同事, id: KR6v0439_B_1c-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1922, content: 華嚴部, id: KR6v0439_B_1c-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1922, content: 華嚴宗, id: KR6v0439_B_1c-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5681, content: 禪宗, id: KR6v0439_B_1c-mulu-9, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 9090, content: 本朝諸宗要集卷一終, id: KR6v0439_B_1c-juan-end, juan_n: 1c, jhead: 本朝諸宗要集卷一終}
 metadata:
   title: 本朝諸宗要集
@@ -26,4 +26,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B32/B32n0177.xml
     old_id: B32n0177
-hash: sha256:e153f93e1e9e4fb4bcd44fffacff841cc6dd7a6967745084022f14c1b617d501
+hash: sha256:3d51b7b694d37de8ef069cf7052c90cb3bf445e16aed38f359124520f1a1dfd0
