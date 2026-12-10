@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 妙哉古之馬鳴大士者起信本論釋摩訶衍末論述于之兮時哉今之義觀法師亦大道本論宗要末論述于之嗚呼以於古而欲令知於今而已爾序旹寶永三曆丙戊中秋洛東逸人
-  hash: sha256:6f3f38d2e40c6a780d8a308299e2212effca5219aae18bc6c1478820350b4f48
+  text: 妙哉古之馬鳴大士者起信本論釋摩訶衍末論述于之兮時哉今之義觀法師亦大道本論宗要末論述于之嗚呼以於古而欲令知於今而已爾序時寶永三曆丙戊中秋洛東逸人
+  hash: sha256:b72a81b5e3c3b5f760adf28d40217232d984d6bcc57391ae0d45e688d808619f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 110本朝諸宗要集卷一, id: KR6v0439_B_1a-juan-start, juan_n: 1a, jhead: 110本朝諸宗要集卷一}
   - {type: 'cbeta:mulu', offset: 0, content: 序, id: KR6v0439_B_1a-mulu-1, level: '1', mulu_type: 序}
@@ -17,4 +17,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B32/B32n0177.xml
     old_id: B32n0177
-hash: sha256:21cb32242bf456aec2f9db1d7c3ef93e9f3a324edbe14ecdd8dad718e32dcdbf
+hash: sha256:c07753e7f5ed149e215b87a5dd0ca9996ebd779b3f7bf984fb8a0728e0aeda15
